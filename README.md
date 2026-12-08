@@ -2,7 +2,7 @@
 
 This repository holds the downloads for [Aurono Atlas](https://auronolabs.com): one release bundle per version, its checksum and its release notes. There is no source code here.
 
-> **Aurono Atlas is in beta.** Each release is published as a pre-release. Expect rough edges, and please report what you find.
+> **Aurono Atlas is in beta.** Each release is published as a pre-release. Expect rough edges, and please send what you find to [eppo@auronolabs.com](mailto:eppo@auronolabs.com).
 
 ## What Atlas is
 
