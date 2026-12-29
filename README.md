@@ -6,7 +6,7 @@ This repository holds the downloads for [Aurono Atlas](https://auronolabs.com): 
 
 ## What Atlas is
 
-Aurono Atlas shows all your crypto in one place: across your exchanges and your own wallets, in euros, day by day. It runs on your own machine. There is no Aurono account and no cloud: your trades, balances and API keys never leave your computer.
+Aurono Atlas gives you one overview of your full crypto portfolio: what is on your exchanges and what is in your own wallets, in euros, day by day. Atlas only reads. Your coins stay where they are. It runs on your own machine. There is no Aurono account and no cloud: your trades, balances and API keys never leave your computer.
 
 What it answers:
 
